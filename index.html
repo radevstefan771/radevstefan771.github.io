@@ -3,24 +3,50 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>idea-hub</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}a{color:#0b57d0}</style>
+<title>idea-hub – product idea research tool</title>
+<meta name="description" content="idea-hub is a private market research tool that uses Google Ads Keyword Planner data to evaluate print-on-demand and digital product ideas.">
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}a{color:#0b57d0}h1{margin-bottom:0}.sub{color:#555;margin-top:4px}</style>
 </head>
 <body>
+<header>
 <h1>idea-hub</h1>
-<p>idea-hub is a private, internal market research tool. It helps its owner find and evaluate ideas for
-print-on-demand and digital products for buyers in the United States and the United Kingdom.</p>
-<h2>What it does</h2>
+<p class="sub">A private market research tool for product ideas</p>
+<nav><a href="index.html">Home</a> · <a href="privacy.html">Privacy policy</a></nav>
+</header>
+<main>
+<h2>What is idea-hub?</h2>
+<p><strong>idea-hub</strong> is a small, private software tool that helps its owner, an independent seller, decide which
+print-on-demand and digital products are worth making for customers in the United States and the United Kingdom.
+Examples are personalised wall charts, planners and photo books.</p>
+<p>For each product idea, idea-hub collects market data, estimates demand and costs, and writes a short research report
+so the owner can decide whether to develop the product.</p>
+
+<h2>How idea-hub uses the Google Ads API</h2>
+<p>idea-hub connects to the owner's own Google Ads account through the Google Ads API, with the owner's permission
+(OAuth). It uses the <strong>Keyword Planner</strong> (KeywordPlanIdeaService) to:</p>
 <ul>
-<li>Reads keyword ideas, search volumes and cost-per-click estimates from the owner's own Google Ads account
-through the Google Ads API (Keyword Planner), to judge demand for a product idea.</li>
-<li>Combines this with public marketplace data and print partner prices to estimate whether a product could be profitable.</li>
-<li>Produces internal reports for the owner. Nothing is published and no ads are created or changed.</li>
+<li>get keyword ideas related to a product idea (for example "family tree wall chart");</li>
+<li>read average monthly search volumes and their trend for the US and the UK;</li>
+<li>read competition levels and estimated cost-per-click ranges.</li>
 </ul>
-<h2>Who uses it</h2>
-<p>Only the owner. It is not offered to other users or businesses, and it accesses no Google Ads account
-other than the owner's own.</p>
-<p><a href="privacy.html">Privacy policy</a></p>
-<p>Contact: <a href="mailto:radevstefan771@gmail.com">radevstefan771@gmail.com</a></p>
+<p>These numbers show how many people search for a product and how competitive it is. They are combined with print
+partner prices and public marketplace data to estimate whether a product could be profitable.</p>
+
+<h2>What idea-hub does not do</h2>
+<ul>
+<li>It does not create, change, pause or delete campaigns, ads, budgets or billing settings.</li>
+<li>It accesses no Google Ads account other than the owner's own, and it is not offered to other users or businesses.</li>
+<li>It does not collect data about people, and it does not create images, ads or other content with Google data.</li>
+<li>It does not sell or share Google Ads data.</li>
+</ul>
+
+<h2>Who can use it</h2>
+<p>idea-hub is an internal tool with a single user, its owner. There is no public sign-up and no login on this website;
+this page and the <a href="privacy.html">privacy policy</a> are public so that anyone can see what the app does.</p>
+
+<h2>Contact</h2>
+<p>Questions about idea-hub: <a href="mailto:radevstefan771@gmail.com">radevstefan771@gmail.com</a></p>
+</main>
+<footer><p><small>idea-hub · <a href="privacy.html">Privacy policy</a></small></p></footer>
 </body>
 </html>
